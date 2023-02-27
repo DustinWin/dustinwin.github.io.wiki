@@ -15,7 +15,7 @@ clash
 ### 2. 安装最新版本
 运行如下命令：
 ```
-curl -o /tmp/clash-linux-arm64 -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/clash-linux-arm64
+curl -o /tmp/clash-linux-arm64 -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/Clash.Meta/clash-linux-arm64
 clash
 ```
 此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
