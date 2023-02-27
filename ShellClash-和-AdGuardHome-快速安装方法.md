@@ -12,17 +12,10 @@ curl -o /tmp/clash-linux-armv8 -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@
 clash
 ```
 此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
-### 2. 安装 Latest 版
+### 2. 安装最新版
 运行如下命令：
 ```
 curl -o /tmp/clash-linux-arm64 -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/clash-linux-arm64
-clash
-```
-此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
-### 3. 安装 Pre-release 版（alpha）
-运行如下命令：
-```
-curl -o /tmp/clash-linux-arm64-alpha -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/clash-linux-arm64-alpha
 clash
 ```
 此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
