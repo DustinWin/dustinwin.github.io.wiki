@@ -5,17 +5,9 @@ curl -o /tmp/ShellClash.tar.gz -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@
 mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && source /tmp/SC_tmp/init.sh
 ```
 ## 二、 安装 [Clash.Meta 内核](https://github.com/MetaCubeX/Clash.Meta)
-### 1. 安装 ShellClash 作者推荐版本 v1.13.2
 运行如下命令：
 ```
 curl -o /tmp/clash-linux-armv8 -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/clash.meta/clash-linux-armv8
-clash
-```
-此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
-### 2. 安装最新版
-运行如下命令：
-```
-curl -o /tmp/clash-linux-arm64 -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/clash-linux-arm64
 clash
 ```
 此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
