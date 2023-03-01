@@ -1,8 +1,8 @@
 ## 说明：
 1. 使用 `cdn.jsdelivr.net` 域名，内容更新会**有 12 小时的延迟**
-2. 若设备可以访问 `raw.githubusercontent.com` 域名，可自行更改链接，如将  
+2. 若设备可以访问 `raw.githubusercontent.com` 域名，可自行替换链接，如将  
 `https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/ShellClash.tar.gz`  
-更改为  
+替换为  
 `https://raw.githubusercontent.com/juewuy/ShellClash/master/bin/ShellClash.tar.gz`  
 即可
 3. 本教程中 **[ShellClash](https://github.com/juewuy/ShellClash) 安装目录为`/data/clash`，[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
