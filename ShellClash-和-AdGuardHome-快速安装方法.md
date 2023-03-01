@@ -24,7 +24,7 @@ clash
 ### 2. 设置 DNS 分流
 **注：搭配 AdGuardHome 时不要使用**  
 ShellClash v1.7.1+ 版本已更新 Clash.Meta 内核至 v1.14.2+，即支持了分流（如**指定国内域名走阿里或腾讯 DNS 解析**）  
-**注：若更改过 DNS 监听端口，记得一并更改 user.yaml 中 `listen: 0.0.0.0:1053` 的端口号**  
+**注：若更改过 DNS 监听端口，请进入 ShellClash 配置->7->8->5，更改为默认的 1053**  
 ① 使用 fake-ip 模式，执行如下命令：
 ```
 curl -o /data/clash/user.yaml -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/DNS-Bypass/fake-ip-mode/user.yaml
