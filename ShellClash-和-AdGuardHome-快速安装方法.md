@@ -21,7 +21,7 @@ clash
 此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核  
 **拓展：**  
 ShellClash v1.7.1+ 版本已更新 Clash.Meta 内核至 v1.14.2+，即支持了分流（如指定国内域名走阿里或腾讯 DNS 解析），快速设置分流执行如下命令：  
-注：搭配 AdGuardHome 时不要使用  
+**注：搭配 AdGuardHome 时不要使用；若更改过 DNS 监听端口，记得一并更改 user.yaml 中 `listen: 0.0.0.0:1053` 中的端口号**  
 使用 fake-ip 模式：
 ```
 curl -o /data/clash/user.yaml -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/DNS-Bypass/fake-ip-mode/user.yaml
@@ -35,7 +35,7 @@ clash -s stop
 clash -s start
 ```
 ## 三、 安装 AdGuardHome
-注：DNS 服务器监听端口须设置为 5625
+**注：DNS 服务器监听端口须设置为 5625**
 ### 1. 安装 AdGuardHome
 运行如下命令：
 ```
