@@ -1,9 +1,9 @@
 ## 说明：
 1. 使用 `cdn.jsdelivr.net` 域名，内容更新会**有 12 小时的延迟**
 2. 若设备可以访问 `raw.githubusercontent.com` 域名，可自行替换链接，如将  
-`https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/ShellClash.tar.gz`  
+`https://cdn.jsdelivr.net/gh/zuozheming/xiangmumingcheng@master/wenjianjia/test.txt`  
 替换为  
-`https://raw.githubusercontent.com/juewuy/ShellClash/master/bin/ShellClash.tar.gz`  
+`https://raw.githubusercontent.com/zuozheming/xiangmumingcheng/master/wenjianjia/test.txt`  
 3. 本教程中 **[ShellClash](https://github.com/juewuy/ShellClash) 安装目录为`/data/clash`，[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
 4. 以下所有命令均可全部复制后直接粘贴执行
 ## 一、 安装 ShellClash
@@ -12,6 +12,7 @@
 curl -o /tmp/ShellClash.tar.gz -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/ShellClash.tar.gz
 mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && source /tmp/SC_tmp/init.sh
 ```
+选择 1 安装到/data 目录（推荐，支持软固化功能）
 ## 二、 安装 [Clash.Meta 内核](https://github.com/MetaCubeX/Clash.Meta)
 ### 1. 安装内核
 执行如下命令：
@@ -37,7 +38,7 @@ clash -s stop
 clash -s start
 ```
 ## 三、 安装 AdGuardHome
-**注：DNS 服务器监听端口须设置为 5625**
+**注：DNS 服务器监听端口须与命令中的端口保持一致，此处设为 5625**
 ### 1. 安装 AdGuardHome
 执行如下命令：
 ```
@@ -53,7 +54,7 @@ ip6tables -t nat -A PREROUTING -p udp --dport 53 -j REDIRECT --to-ports 5625
 vi /data/auto_ssh/auto_ssh.sh
 ```
 ### 2. 添加开机启动
-粘贴如下命令并保存：
+按一下 Ins 键（Insert 键），在最下方粘贴如下命令：
 ```
 /data/AdGuardHome/AdGuardHome -s install
 /data/AdGuardHome/AdGuardHome -s start
@@ -62,6 +63,7 @@ iptables -t nat -A PREROUTING -p udp --dport 53 -j REDIRECT --to-ports 5625
 ip6tables -t nat -A PREROUTING -p tcp --dport 53 -j REDIRECT --to-ports 5625
 ip6tables -t nat -A PREROUTING -p udp --dport 53 -j REDIRECT --to-ports 5625
 ```
+按一下 Esc 键（退出键），输入英文冒号“:”，继续输入“wq”并回车
 ## 四、 升级 AdGuardHome
 执行如下命令：
 ```
