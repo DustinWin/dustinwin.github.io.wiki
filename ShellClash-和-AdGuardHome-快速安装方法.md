@@ -1,4 +1,4 @@
-## 说明：若无法访问`raw.githubusercontent.com`，请使用`cdn.jsdelivr.net`（内容更新会延迟 12 小时）
+## 说明：若无法访问 `raw.githubusercontent.com`，请使用 `cdn.jsdelivr.net`（内容更新会延迟 12 小时）
 ## 一、 安装 [ShellClash](https://github.com/juewuy/ShellClash)
 运行如下命令：
 ```
