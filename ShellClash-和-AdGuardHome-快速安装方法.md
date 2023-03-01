@@ -11,6 +11,14 @@ curl -o /tmp/clash-linux-armv8 -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@
 clash
 ```
 此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
+### 拓展
+ShellClash v1.7.1+ 版本已更新 Clash.Meta 内核至 v1.14.2+，即支持了分流（如指定国内域名走阿里或腾讯 DNS 解析），快速设置分流执行如下命令：  
+注：DNS 监听端口为 56252
+```
+curl -o /data/clash/user.yaml -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/user.yaml
+clash -s stop
+clash -s start
+```
 ## 三、 安装 [AdGuardHome](https://github.com/AdguardTeam/AdGuardHome)
 注：DNS 服务器监听端口须设置为 5625
 ### 1. 安装 AdGuardHome
