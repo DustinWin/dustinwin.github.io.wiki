@@ -4,7 +4,6 @@
 `https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/ShellClash.tar.gz`  
 替换为  
 `https://raw.githubusercontent.com/juewuy/ShellClash/master/bin/ShellClash.tar.gz`  
-即可
 3. 本教程中 **[ShellClash](https://github.com/juewuy/ShellClash) 安装目录为`/data/clash`，[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
 4. 以下所有命令均可全部复制后直接粘贴执行
 ## 一、 安装 ShellClash
