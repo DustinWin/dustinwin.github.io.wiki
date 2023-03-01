@@ -7,14 +7,14 @@
 即可
 3. 本教程中 **[ShellClash](https://github.com/juewuy/ShellClash) 安装目录为`/data/clash`，[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
 ## 一、 安装 ShellClash
-运行如下命令：
+执行如下命令：
 ```
 curl -o /tmp/ShellClash.tar.gz -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/ShellClash.tar.gz
 mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && source /tmp/SC_tmp/init.sh
 ```
 ## 二、 安装 [Clash.Meta 内核](https://github.com/MetaCubeX/Clash.Meta)
 ### 1. 安装内核
-运行如下命令：
+执行如下命令：
 ```
 curl -o /tmp/clash-linux-armv8 -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/clash.meta/clash-linux-armv8
 clash
@@ -24,13 +24,13 @@ clash
 **注：搭配 AdGuardHome 时不要使用**  
 ShellClash v1.7.1+ 版本已更新 Clash.Meta 内核至 v1.14.2+，即支持了分流（如**指定国内域名走阿里或腾讯 DNS 解析**）  
 **注：若更改过 DNS 监听端口，记得一并更改 user.yaml 中 `listen: 0.0.0.0:1053` 的端口号**  
-① 使用 fake-ip 模式，运行如下命令：
+① 使用 fake-ip 模式，执行如下命令：
 ```
 curl -o /data/clash/user.yaml -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/DNS-Bypass/fake-ip-mode/user.yaml
 clash -s stop
 clash -s start
 ```
-② 使用 redir-host 模式，运行如下命令：
+② 使用 redir-host 模式，执行如下命令：
 ```
 curl -o /data/clash/user.yaml -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/DNS-Bypass/redir-host-mode/user.yaml
 clash -s stop
@@ -39,7 +39,7 @@ clash -s start
 ## 三、 安装 AdGuardHome
 **注：DNS 服务器监听端口须设置为 5625**
 ### 1. 安装 AdGuardHome
-运行如下命令：
+执行如下命令：
 ```
 mkdir -p /data/AdGuardHome
 curl -o /data/AdGuardHome/AdGuardHome -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/AdGuardHome
@@ -63,7 +63,7 @@ ip6tables -t nat -A PREROUTING -p tcp --dport 53 -j REDIRECT --to-ports 5625
 ip6tables -t nat -A PREROUTING -p udp --dport 53 -j REDIRECT --to-ports 5625
 ```
 ## 四、 升级 AdGuardHome
-运行如下命令：
+执行如下命令：
 ```
 curl -o /data/AdGuardHome/AdGuardHome -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/AdGuardHome
 chmod +x /data/AdGuardHome/AdGuardHome
