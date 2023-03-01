@@ -24,7 +24,7 @@ clash
 此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
 ### 拓展
 ShellClash v1.7.1+ 版本已更新 Clash.Meta 内核至 v1.14.2+，即支持了分流（如指定国内域名走阿里或腾讯 DNS 解析），快速设置分流执行如下命令：  
-注：DNS 监听端口为 56252
+注：DNS 监听端口为 56252，采用 fake-ip 模式
 ```
 curl -o /data/clash/user.yaml -L https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/user.yaml
 clash -s stop
