@@ -1,15 +1,10 @@
 ## 说明：
-1. 使用 `cdn.jsdelivr.net` 域名，内容更新会**有 12 小时的延迟**
-2. 若设备可以访问 `raw.githubusercontent.com` 域名，可自行替换链接，如将  
-`https://cdn.jsdelivr.net/gh/zuozheming/xiangmumingcheng@master/wenjianjia/test.txt`  
-替换为  
-`https://raw.githubusercontent.com/zuozheming/xiangmumingcheng/master/wenjianjia/test.txt`  
-3. 本教程中 **[ShellClash](https://github.com/juewuy/ShellClash) 安装目录为`/data/clash`，[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
-4. 以下所有命令均可全部复制后直接粘贴执行
+1. 本教程中 **[ShellClash](https://github.com/juewuy/ShellClash) 安装目录为`/data/clash`，[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
+2. 以下所有命令均可全部复制后直接粘贴执行
 ## 一、 安装 ShellClash
 执行如下命令：
 ```
-curl -o /tmp/ShellClash.tar.gz -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/ShellClash.tar.gz
+curl -o /tmp/ShellClash.tar.gz -L https://ghproxy.com/https://raw.githubusercontent.com/juewuy/ShellClash/master/bin/ShellClash.tar.gz
 mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && source /tmp/SC_tmp/init.sh
 ```
 选择 1 安装到/data 目录（推荐，支持软固化功能）
@@ -17,7 +12,7 @@ mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && sou
 ### 1. 安装内核
 执行如下命令：
 ```
-curl -o /tmp/clash-linux-armv8 -L https://cdn.jsdelivr.net/gh/juewuy/ShellClash@master/bin/clash.meta/clash-linux-armv8
+curl -o /tmp/clash-linux-armv8 -L https://ghproxy.com/https://raw.githubusercontent.com/juewuy/ShellClash/master/bin/clash.meta/clash-linux-armv8
 clash
 ```
 此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核  
@@ -27,13 +22,13 @@ ShellClash v1.7.1+ 版本已更新 Clash.Meta 内核至 v1.14.2+，即支持了�
 **注：若更改过 DNS 监听端口，请进入 ShellClash 配置->7->8->5，更改为默认的 1053**  
 ① 使用 fake-ip 模式，执行如下命令：
 ```
-curl -o /data/clash/user.yaml -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/DNS-Bypass/fake-ip-mode/user.yaml
+curl -o /data/clash/user.yaml -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/DNS-Bypass/fake-ip-mode/user.yaml
 clash -s stop
 clash -s start
 ```
 ② 使用 redir-host 模式，执行如下命令：
 ```
-curl -o /data/clash/user.yaml -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/DNS-Bypass/redir-host-mode/user.yaml
+curl -o /data/clash/user.yaml -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/DNS-Bypass/redir-host-mode/user.yaml
 clash -s stop
 clash -s start
 ```
@@ -43,7 +38,7 @@ clash -s start
 执行如下命令：
 ```
 mkdir -p /data/AdGuardHome
-curl -o /data/AdGuardHome/AdGuardHome -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/AdGuardHome
+curl -o /data/AdGuardHome/AdGuardHome -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/AdGuardHome
 chmod +x /data/AdGuardHome/AdGuardHome
 /data/AdGuardHome/AdGuardHome -s install
 /data/AdGuardHome/AdGuardHome -s start
@@ -67,7 +62,7 @@ ip6tables -t nat -A PREROUTING -p udp --dport 53 -j REDIRECT --to-ports 5625
 ## 四、 升级 AdGuardHome
 执行如下命令：
 ```
-curl -o /data/AdGuardHome/AdGuardHome -L https://cdn.jsdelivr.net/gh/DustinWin/Router-Plugins@main/AdGuardHome
+curl -o /data/AdGuardHome/AdGuardHome -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/AdGuardHome
 chmod +x /data/AdGuardHome/AdGuardHome
 reboot
 ```
