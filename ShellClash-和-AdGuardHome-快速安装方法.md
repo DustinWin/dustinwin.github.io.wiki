@@ -1,8 +1,8 @@
 ## 说明：
-1. 本教程中 **[ShellClash](https://github.com/juewuy/ShellClash) 安装目录为`/data/clash`，[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
+1. 本教程中 **[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
 2. 本教程仅适用于搭载 ARMv8 架构 CPU 的路由器
 3. 以下所有命令均可全部复制后直接粘贴执行
-## 一、 安装 ShellClash
+## 一、 安装 [ShellClash](https://github.com/juewuy/ShellClash)
 执行如下命令：
 ```
 curl -o /tmp/ShellClash.tar.gz -L https://ghproxy.com/https://raw.githubusercontent.com/juewuy/ShellClash/master/bin/ShellClash.tar.gz
@@ -16,22 +16,26 @@ mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && sou
 curl -o /tmp/clash-linux-armv8 -L https://ghproxy.com/https://raw.githubusercontent.com/juewuy/ShellClash/master/bin/clash.meta/clash-linux-armv8
 clash
 ```
-此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核  
+此时脚本会自动“发现可用的内核文件”，选择 1 加载，后选择 3 Clash.Meta 内核
+或者执行如下命令：
+```
+curl -o $clashdir/clash -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/clash
+chmod +x $clashdir/clash
+$clashdir/start.sh restart
+```  
 ### 2. 设置 DNS 分流
 **注：搭配 AdGuardHome 时请不要使用**  
 ShellClash v1.7.1+ 版本已更新 Clash.Meta 内核至 v1.14.2+，即支持了分流（如**指定国内域名走阿里或腾讯 DNS 解析**）  
 **注：若更改过 DNS 监听端口，请进入 ShellClash 配置->7->8->5，更改为默认的 1053**  
 ① 使用 fake-ip 模式，执行如下命令：
 ```
-curl -o /data/clash/user.yaml -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/DNS-Bypass/fake-ip-mode/user.yaml
-clash -s stop
-clash -s start
+curl -o $clashdir/user.yaml -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/DNS-Bypass/fake-ip-mode/user.yaml
+$clashdir/start.sh restart
 ```
 ② 使用 redir-host 模式，执行如下命令：
 ```
-curl -o /data/clash/user.yaml -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/DNS-Bypass/redir-host-mode/user.yaml
-clash -s stop
-clash -s start
+curl -o $clashdir/user.yaml -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/DNS-Bypass/redir-host-mode/user.yaml
+$clashdir/start.sh restart
 ```
 ## 三、 安装 AdGuardHome
 **注：DNS 服务器监听端口须与命令中的端口保持一致，此处设为 5625**
