@@ -1,6 +1,7 @@
 ## 说明：
 1. 本教程中 **[ShellClash](https://github.com/juewuy/ShellClash) 安装目录为`/data/clash`，[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 安装目录为`/data/AdGuardHome`**
-2. 以下所有命令均可全部复制后直接粘贴执行
+2. 本教程仅适用于搭载 ARMv8 架构 CPU 的路由器
+3. 以下所有命令均可全部复制后直接粘贴执行
 ## 一、 安装 ShellClash
 执行如下命令：
 ```
@@ -8,7 +9,7 @@ curl -o /tmp/ShellClash.tar.gz -L https://ghproxy.com/https://raw.githubusercont
 mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && source /tmp/SC_tmp/init.sh
 ```
 选择 1 安装到/data 目录（推荐，支持软固化功能）
-## 二、 安装 [Clash.Meta 内核](https://github.com/MetaCubeX/Clash.Meta)
+## 二、 安装 [Clash.Meta](https://github.com/MetaCubeX/Clash.Meta) 内核
 ### 1. 安装内核
 执行如下命令：
 ```
