@@ -20,13 +20,13 @@ mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && sou
 其它架构 CPU 的链接后缀对应如下：
 |CPU 架构|链接后缀|
 |:----|:----|
-|AMD64|clash-linux-amd64|
-|ARMv5|clash-linux-armv5|
-|ARMv7|clash-linux-armv7|
-|ARMv8|clash-linux-armv8|
-|mips-softfloat|clash-linux-mips-softfloat|
-|mipsle-hardfloat|clash-linux-mipsle-hardfloat|
-|mipsle-softfloat|clash-linux-mipsle-softfloat|
+|AMD64|`clash-linux-amd64`|
+|ARMv5|`clash-linux-armv5`|
+|ARMv7|`clash-linux-armv7`|
+|ARMv8|`clash-linux-armv8`|
+|mips-softfloat|`clash-linux-mips-softfloat`|
+|mipsle-hardfloat|`clash-linux-mipsle-hardfloat`|
+|mipsle-softfloat|`clash-linux-mipsle-softfloat`|
 
 执行如下命令：
 ```
