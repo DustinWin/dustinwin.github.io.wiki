@@ -15,7 +15,8 @@ mkdir -p /tmp/SC_tmp && tar -zxf '/tmp/ShellClash.tar.gz' -C /tmp/SC_tmp/ && sou
 选择 1 安装到/data 目录（推荐，支持软固化功能）
 ## 二、 安装 [Clash.Meta](https://github.com/MetaCubeX/Clash.Meta) 内核
 ### 1. 安装内核
-注：如果是搭载非 ARMv8 架构的 CPU，需要**修改链接后缀**，比如使用的是搭载 ARMv7 架构 CPU 的路由器，就修改为：  
+**注：如果使用的是搭载非 ARMv8 架构 CPU 的路由器，需要修改一下链接后缀，其余部分不需要任何修改就可以正常识别**  
+比如搭载的是 ARMv7 架构的 CPU，就修改为：  
 `https://ghproxy.com/https://raw.githubusercontent.com/juewuy/ShellClash/master/bin/clash.meta/clash-linux-armv7`  
 其它架构 CPU 的链接后缀对应如下：
 |CPU 架构|链接后缀|
@@ -43,7 +44,7 @@ $clashdir/start.sh restart
 ### 2. 设置 DNS 分流
 **注：搭配 AdGuardHome 时请不要使用**  
 ShellClash v1.7.1+ 版本已更新 Clash.Meta 内核至 v1.14.2+，即支持了分流（如**指定国内域名走阿里或腾讯 DNS 解析**）  
-注：若更改过 DNS 监听端口，请进入 ShellClash 配置->7->8->5，更改为默认的 1053  
+**注：若更改过 DNS 监听端口，请进入 ShellClash 配置->7->8->5，更改为默认的 1053**  
 ① 使用 fake-ip 模式，执行如下命令：
 ```
 curl -o $clashdir/user.yaml -L https://ghproxy.com/https://raw.githubusercontent.com/DustinWin/Router-Plugins/main/DNS-Bypass/fake-ip-mode/user.yaml
@@ -55,7 +56,7 @@ curl -o $clashdir/user.yaml -L https://ghproxy.com/https://raw.githubusercontent
 $clashdir/start.sh restart
 ```
 ## 三、 安装 AdGuardHome
-注：DNS 服务器监听端口须与命令中的端口保持一致，此处设为 5625
+**注：DNS 服务器监听端口须与命令中的端口保持一致，此处设为 5625**
 ### 1. 安装 AdGuardHome
 执行如下命令：
 ```
