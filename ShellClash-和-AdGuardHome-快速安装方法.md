@@ -4,7 +4,7 @@
 ```
 uname -ms | tr ' ' '_' | tr '[A-Z]' '[a-z]'
 ```
-若执行结果是 linux_aarch64，就是搭载 ARMv8 架构  
+若执行结果是 linux_aarch64，就是搭载的 ARMv8 架构  
 3. 以下所有命令均可全部复制后直接粘贴执行
 ## 一、 安装 [ShellClash](https://github.com/juewuy/ShellClash)
 执行如下命令：
